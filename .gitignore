@@ -1,0 +1,15 @@
+# Environment
+venv/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Data and Models
+data/
+models/
+
+# Logs and Reports
+*.log
+.coverage
+htmlcov/
